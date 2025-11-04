@@ -1,0 +1,18 @@
+#gameContainer{
+    text-align: center;
+}
+#gameBoard{
+    border: 3px solid;
+}
+#score{
+    font-family: 'Permanent Marker', cursive;
+    font-size: 100px;
+    display: block;
+}
+#restartBtn{
+    width: 100px;
+    height: 50px;
+    font-size: 20px;
+    background: #12f334;
+    border-radius: 10px;
+}

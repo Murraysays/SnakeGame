@@ -1,0 +1,132 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    background-color: #444;
+    color: #fff;
+    width: 400px;
+    /* border: 2px solid; */
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: space-evenly;
+    padding: 20px 10px;
+    box-shadow: 0 0 20px #999;
+}
+.container div{
+    /* border: 2px solid; */
+}
+header h1{
+    margin-left: 20px;
+}
+#display{   
+    background: #888;
+    /* width: 90%;
+    height: 100px; */
+    margin: 0 auto;
+    /* border: 2px solid; */
+    font-size: 23px;
+}
+.parentGrid{
+    /* border: 2px solid; */
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    /* height: 400px; */
+}
+.functions{
+    display: flex;
+    grid-column: 1 / 4;
+    grid-row: 1 / 2;
+}
+.functions div{
+    width: 50%;
+    height: 100%;
+    /* border: 2px solid; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* text-align: center; */
+}
+.addition{
+    /* border: 2px solid ; */
+    grid-column: 4;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.numbers {
+    display: flex;
+    flex-wrap: wrap;
+    grid-column: 1 / 4;
+    grid-row: 2 / 5;
+}
+.numbers div{
+    width: 33%;
+    height: 33%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* padding: 10px 10px; */
+    /* border: 2px solid; */
+}
+.arithmetics{
+    grid-column: 4;
+    grid-row: 2 / 5;
+}
+.arithmetics div{
+    height: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.equalTo{
+    background-color: orangered;
+    grid-column: 2 / 5;
+    grid-row: 5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.zero{
+    grid-column: 1 / 2;
+    grid-row: 5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.functions div,
+.addition,
+.equalTo,
+.zero{
+    height: 60px;
+}
+.functions div,
+.addition,
+.equalTo,
+.zero,
+.numbers div,
+.arithmetics div {
+    font-size: 20px;
+    /* box-shadow: 0 0 5px #222; */
+}
+.functions div:hover,
+.addition:hover,
+.equalTo:hover,
+.zero:hover,
+.numbers div:hover,
+.arithmetics div:hover  {
+    background: #777;
+    box-shadow: 0 0 5px #222;
+    cursor: pointer;
+}
